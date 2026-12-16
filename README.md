@@ -2,10 +2,6 @@
 
 MRARE is a recommendation-system application organized around a Flask backend and a separate frontend workspace.
 
-![Application structure](docs/application-structure.svg)
-
-*Conceptual repository diagram; it does not represent a verified live deployment.*
-
 ## Current repository structure
 
 ```text
